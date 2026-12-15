@@ -47,7 +47,7 @@ capability does not turn VRC Explorer into a fallback or legacy-only product.
   `helianthus-modbusreg`
 - generic CAN/SocketCAN transport and profiles: `helianthus-canbus` and
   `helianthus-canbusreg`
-- GREE VRF protocol evidence: `helianthus-docs-gree-vrf`
+- GREE VRF protocol evidence: [`helianthus-docs-canbus/protocols/gree`](https://github.com/Project-Helianthus/helianthus-docs-canbus/tree/main/protocols/gree)
 
 `helianthus-ship-go` and `helianthus-spine-go` are temporary upstream
 forks/dependencies used by the EEBUS work. Treat them as integration surfaces,
@@ -71,7 +71,7 @@ Publish reusable knowledge in the corresponding protocol docs:
 - EEBUS/SHIP/SPINE -> [`helianthus-docs-eebus`](https://github.com/Project-Helianthus/helianthus-docs-eebus)
 - MODBUS/SunSpec -> [`helianthus-docs-modbus`](https://github.com/Project-Helianthus/helianthus-docs-modbus)
 - generic CAN/SocketCAN -> [`helianthus-docs-canbus`](https://github.com/Project-Helianthus/helianthus-docs-canbus)
-- GREE VRF -> [`helianthus-docs-gree-vrf`](https://github.com/Project-Helianthus/helianthus-docs-gree-vrf)
+- GREE VRF -> [`helianthus-docs-canbus/protocols/gree`](https://github.com/Project-Helianthus/helianthus-docs-canbus/tree/main/protocols/gree)
 - other protocols -> their own public docs repository or documented public
   source until one exists
 

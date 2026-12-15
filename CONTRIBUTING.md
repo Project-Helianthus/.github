@@ -104,9 +104,7 @@ Route knowledge to its owner:
 - EEBUS/SHIP/SPINE material -> [`helianthus-docs-eebus`](https://github.com/Project-Helianthus/helianthus-docs-eebus)
 - MODBUS/SunSpec material -> [`helianthus-docs-modbus`](https://github.com/Project-Helianthus/helianthus-docs-modbus)
 - generic CAN/SocketCAN material -> [`helianthus-docs-canbus`](https://github.com/Project-Helianthus/helianthus-docs-canbus)
-- GREE VRF CAN/UART material -> the intended `helianthus-docs-gree-vrf`
-  owner when its public repository is available; current public receive-only
-  replay evidence is in [`helianthus-canbusreg` at `233fd48`](https://github.com/Project-Helianthus/helianthus-canbusreg/commit/233fd48136fa0e5024d87f3676c99990ef0d94b6)
+- GREE VRF CAN/UART material -> [`helianthus-docs-canbus/protocols/gree`](https://github.com/Project-Helianthus/helianthus-docs-canbus/tree/main/protocols/gree). Current public receive-only replay evidence is in [`helianthus-canbusreg` at `233fd48`](https://github.com/Project-Helianthus/helianthus-canbusreg/commit/233fd48136fa0e5024d87f3676c99990ef0d94b6)
 - another protocol -> its corresponding public docs repository or documented
   public source until a dedicated docs repository exists
 - cross-protocol semantics -> the owning semantic/platform documentation, with

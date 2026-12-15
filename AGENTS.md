@@ -57,7 +57,7 @@ shapes.
 | `helianthus-canbus` | generic receive-only CAN and SocketCAN transport foundation |
 | `helianthus-canbusreg` | fail-closed CAN profile registry |
 | `helianthus-docs-canbus` | CAN-native public architecture, protocol, and evidence documentation |
-| `helianthus-docs-gree-vrf` | GREE VRF CAN/UART-native public protocol documentation |
+| [`helianthus-docs-canbus/protocols/gree`](https://github.com/Project-Helianthus/helianthus-docs-canbus/tree/main/protocols/gree) | GREE VRF CAN/UART-native public protocol documentation |
 
 `helianthus-ship-go` and `helianthus-spine-go` are temporary forks used as
 upstream dependencies while integration and contribution work converges. They
@@ -161,7 +161,7 @@ Documentation follows protocol ownership:
 | EEBUS/SHIP/SPINE behavior, identities, or evidence | `helianthus-docs-eebus` |
 | MODBUS/SunSpec behavior, profiles, devices, or evidence | `helianthus-docs-modbus` |
 | Generic CAN/SocketCAN behavior and profiles | `helianthus-docs-canbus` |
-| GREE VRF CAN/UART behavior or evidence | `helianthus-docs-gree-vrf` |
+| GREE VRF CAN/UART behavior or evidence | [`helianthus-docs-canbus/protocols/gree`](https://github.com/Project-Helianthus/helianthus-docs-canbus/tree/main/protocols/gree) |
 | Another protocol's native behavior | that protocol's corresponding public docs repository or documented public source until one exists |
 | Cross-protocol semantic contract | the owning semantic/platform documentation, with links to each protocol-native evidence source |
 
