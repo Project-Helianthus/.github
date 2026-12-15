@@ -25,7 +25,7 @@ the evidence required for the change.
   `helianthus-docs-modbus`
 - generic CAN/SocketCAN: `helianthus-canbus`, `helianthus-canbusreg`, and
   `helianthus-docs-canbus`
-- GREE VRF CAN/UART: `helianthus-docs-gree-vrf`
+- GREE VRF CAN/UART: [`helianthus-docs-canbus/protocols/gree`](https://github.com/Project-Helianthus/helianthus-docs-canbus/tree/main/protocols/gree)
 - OCPP, Matter, and future energy protocols: equal architectural targets whose
   repository and maturity status must be verified before work starts
 
@@ -98,7 +98,7 @@ Route reusable knowledge by protocol:
 - EEBUS/SHIP/SPINE -> [`helianthus-docs-eebus`](https://github.com/Project-Helianthus/helianthus-docs-eebus)
 - MODBUS/SunSpec -> [`helianthus-docs-modbus`](https://github.com/Project-Helianthus/helianthus-docs-modbus)
 - generic CAN/SocketCAN -> [`helianthus-docs-canbus`](https://github.com/Project-Helianthus/helianthus-docs-canbus)
-- GREE VRF -> [`helianthus-docs-gree-vrf`](https://github.com/Project-Helianthus/helianthus-docs-gree-vrf)
+- GREE VRF -> [`helianthus-docs-canbus/protocols/gree`](https://github.com/Project-Helianthus/helianthus-docs-canbus/tree/main/protocols/gree)
 - another protocol -> its corresponding public docs repository or documented
   public source until one exists
 - cross-protocol semantics -> the owning semantic/platform docs, linked back to
