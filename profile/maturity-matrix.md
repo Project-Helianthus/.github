@@ -62,5 +62,10 @@ implementation.
 The add-on image name in configuration is not an image digest. A version string,
 merged library change, or successful development build does not establish that
 an installed add-on contains the same source. The exact release package BOM,
-applicable security review, T01..T88, and exhaustive dated physical validation
-remain release gates.
+applicable security review, the
+[`adaptermux-v2` transport matrix](https://github.com/Project-Helianthus/helianthus-gateway/blob/main/matrix/M7-adaptermux-conformance-matrix.md),
+and exhaustive dated physical validation remain release gates. The matrix cells
+run in one [hardware session](https://github.com/Project-Helianthus/helianthus-gateway/issues/1099)
+on the release candidate, as its
+[run sheet](https://github.com/Project-Helianthus/helianthus-gateway/blob/main/docs/testing/hardware-session-run-sheet.md)
+lists them.

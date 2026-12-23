@@ -69,8 +69,8 @@ review, or redefine ownership.
 Human-readable plans may guide cross-repository work, but they remain inert.
 They do not create authority tokens, workflow runtimes, mutable execution
 state, or post-merge effects. Normal work begins from live GitHub state:
-inspect the merged guide when relevant, then current issues, branches, pull
-requests, reviews, and checks. A requested scope authorizes ordinary public
+read the owning issue and the release project, then inspect current branches,
+pull requests, reviews, and checks. A requested scope authorizes ordinary public
 repository work such as issues, branches, code, documentation, tests, reviews,
 and pull requests.
 

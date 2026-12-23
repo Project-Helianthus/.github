@@ -59,11 +59,15 @@ tests, lint with zero findings, Storage and EVSE mapping gates, and the Gateway
 flag smoke check. The exact accepted source revision is
 `ae8bdcd17997586f4bc68b51224d30b1be353acb`.
 
-T01..T88 was **NOT RUN** for this anonymous source-build proof. The only runtime
-change adds a final caller-cancellation check before an existing B503 command
-emission; it does not change framing, endpoint topology, or protocol semantics.
-T01..T88 remains mandatory against the final release-candidate bill of
-materials. No unexpected failure or xpass was accepted.
+No transport matrix was run for this anonymous source-build proof. The only
+runtime change adds a final caller-cancellation check before an existing B503
+command emission; it does not change framing, endpoint topology, or protocol
+semantics. No unexpected failure or xpass was accepted.
+
+The transport matrix of the gateway is
+[`adaptermux-v2`](https://github.com/Project-Helianthus/helianthus-gateway/blob/main/matrix/M7-adaptermux-conformance-matrix.md).
+Its cells run on the release candidate in one
+[hardware session](https://github.com/Project-Helianthus/helianthus-gateway/issues/1099).
 
 ## Finding closed during the proof
 
