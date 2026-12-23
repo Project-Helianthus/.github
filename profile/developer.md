@@ -12,7 +12,7 @@ the evidence required for the change.
   eBUS transport, framing, protocol primitives, and codecs
 - [`helianthus-ebusreg`](https://github.com/Project-Helianthus/helianthus-ebusreg):
   eBUS-native registry, identity, qualification, and projection
-- [`helianthus-ebusgateway`](https://github.com/Project-Helianthus/helianthus-ebusgateway):
+- [`helianthus-gateway`](https://github.com/Project-Helianthus/helianthus-gateway):
   current runtime composition, GraphQL, MCP, Portal, metrics, scans, and the
   integrated mux; the universal public lifecycle/configuration service remains
   in progress
@@ -36,7 +36,7 @@ forks/dependencies, not permanent Helianthus-owned products.
 
 - [`helianthus-ha-addon`](https://github.com/Project-Helianthus/helianthus-ha-addon)
 - [`helianthus-ha-integration`](https://github.com/Project-Helianthus/helianthus-ha-integration)
-- public GraphQL/M2M contracts exposed by `helianthus-ebusgateway`
+- public GraphQL/M2M contracts exposed by `helianthus-gateway`
 
 ### Semantic Owner
 
@@ -53,7 +53,7 @@ Gateway or rename a native registry.
 - `helianthus-vrc-explorer` is active, not deprecated, and remains a
   standalone/community VRC/eBUS and `ebusd` tool
 - `helianthus-ebus-adapter-proxy` is deprecated; new mux work belongs in
-  `helianthus-ebusgateway`
+  `helianthus-gateway`
 - `helianthus-tinyebus` and `helianthus-ebus-adapter-pic` are deprecated
   historical oracle, harness, firmware, and validation references
 

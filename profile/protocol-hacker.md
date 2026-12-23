@@ -8,7 +8,7 @@ differ.
 ## Gateway Portal
 
 The Portal in
-[`helianthus-ebusgateway`](https://github.com/Project-Helianthus/helianthus-ebusgateway)
+[`helianthus-gateway`](https://github.com/Project-Helianthus/helianthus-gateway)
 is the gateway-native UI for projection, timeline, provenance, snapshot, and
 issue-bundle workflows.
 

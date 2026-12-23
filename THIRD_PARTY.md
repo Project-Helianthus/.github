@@ -5,7 +5,7 @@ not a legal conclusion or a substitute for the named license files. Preserve
 license text, notices, attribution, and source obligations that apply to the
 exact artifact being redistributed.
 
-The software snapshot is the Gateway [`go.mod` at `8e6194e`](https://github.com/Project-Helianthus/helianthus-ebusgateway/blob/8e6194e964da043e1806790ebe451fab61e6b588/go.mod).
+The software snapshot is the Gateway [`go.mod` at `8e6194e`](https://github.com/Project-Helianthus/helianthus-gateway/blob/8e6194e964da043e1806790ebe451fab61e6b588/go.mod).
 That tree has no checked-in `vendor/` directory. Dependencies are resolved as Go
 modules; this inventory includes every module named by that manifest, plus the
 public Matter source anchor. A release BOM must regenerate this inventory if any
