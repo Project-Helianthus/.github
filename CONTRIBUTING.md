@@ -31,6 +31,9 @@ Before starting or resuming work:
 
 Small one-repository changes may start directly in the target repository.
 
+Report a security problem as described in the [security policy](./SECURITY.md),
+not in a public issue.
+
 ## Issue Standard
 
 Use this structure for implementation issues:

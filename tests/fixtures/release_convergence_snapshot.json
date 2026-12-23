@@ -1,0 +1,503 @@
+{
+  "recorded": "2026-12-23",
+  "projects": {
+    "2": [
+      {
+        "id": 241197822,
+        "content_type": "Issue",
+        "content": {
+          "html_url": "https://github.com/Project-Helianthus/.github/issues/31",
+          "number": 31,
+          "title": "[0.7] 0.7: Daybreak Blue review of the complete candidate",
+          "state": "open",
+          "labels": [],
+          "repository": {
+            "name": ".github",
+            "private": false
+          },
+          "body": ""
+        },
+        "fields": [
+          {
+            "name": "Status",
+            "data_type": "single_select",
+            "value": {
+              "name": {
+                "raw": "Todo"
+              }
+            }
+          },
+          {
+            "name": "Release",
+            "data_type": "single_select",
+            "value": {
+              "name": {
+                "raw": "0.7"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": 241197844,
+        "content_type": "Issue",
+        "content": {
+          "html_url": "https://github.com/Project-Helianthus/.github/issues/32",
+          "number": 32,
+          "title": "[0.7] Publish release0.7 after all gates",
+          "state": "open",
+          "labels": [],
+          "repository": {
+            "name": ".github",
+            "private": false
+          },
+          "body": ""
+        },
+        "fields": [
+          {
+            "name": "Status",
+            "data_type": "single_select",
+            "value": {
+              "name": {
+                "raw": "Todo"
+              }
+            }
+          },
+          {
+            "name": "Release",
+            "data_type": "single_select",
+            "value": {
+              "name": {
+                "raw": "0.7"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": 273996667,
+        "content_type": "Issue",
+        "content": {
+          "html_url": "https://github.com/Project-Helianthus/helianthus-gateway/issues/1099",
+          "number": 1099,
+          "title": "[0.7] Consolidated T01–T88 / AD01–AD12 hardware session on the release candidate",
+          "state": "open",
+          "labels": [],
+          "repository": {
+            "name": "helianthus-gateway",
+            "private": false
+          },
+          "body": ""
+        },
+        "fields": [
+          {
+            "name": "Status",
+            "data_type": "single_select",
+            "value": {
+              "name": {
+                "raw": "In Progress"
+              }
+            }
+          },
+          {
+            "name": "Release",
+            "data_type": "single_select",
+            "value": {
+              "name": {
+                "raw": "0.7"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": 285194464,
+        "content_type": "Issue",
+        "content": {
+          "html_url": "https://github.com/Project-Helianthus/helianthus-vrc-explorer/issues/328",
+          "number": 328,
+          "title": "[0.7] Certification run: VRC Explorer as the external ENH client through the gateway AdapterMux",
+          "state": "open",
+          "labels": [],
+          "repository": {
+            "name": "helianthus-vrc-explorer",
+            "private": false
+          },
+          "body": ""
+        },
+        "fields": [
+          {
+            "name": "Status",
+            "data_type": "single_select",
+            "value": {
+              "name": {
+                "raw": "In Progress"
+              }
+            }
+          },
+          {
+            "name": "Release",
+            "data_type": "single_select",
+            "value": {
+              "name": {
+                "raw": "0.7"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": 286542429,
+        "content_type": "Issue",
+        "content": {
+          "html_url": "https://github.com/Project-Helianthus/helianthus-gateway/issues/991",
+          "number": 991,
+          "title": "[0.7, conditional on the GPIO adapter] eBUS northbound: registered slave subscribers with automatic transaction-scoped responder ownership",
+          "state": "open",
+          "labels": [
+            {
+              "name": "enhancement"
+            },
+            {
+              "name": "area:transport"
+            },
+            {
+              "name": "hold-for-operator"
+            }
+          ],
+          "repository": {
+            "name": "helianthus-gateway",
+            "private": false
+          },
+          "body": ""
+        },
+        "fields": [
+          {
+            "name": "Status",
+            "data_type": "single_select",
+            "value": {
+              "name": {
+                "raw": "In Progress"
+              }
+            }
+          },
+          {
+            "name": "Release",
+            "data_type": "single_select",
+            "value": {
+              "name": {
+                "raw": "0.7"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": 289410688,
+        "content_type": "Issue",
+        "content": {
+          "html_url": "https://github.com/Project-Helianthus/helianthus-vrc-explorer/issues/280",
+          "number": 280,
+          "title": "[P1][UX] Add Resource-Intensive Preset Warnings for Advanced Users",
+          "state": "open",
+          "labels": [
+            {
+              "name": "draft"
+            },
+            {
+              "name": "adversarial-review"
+            },
+            {
+              "name": "p1"
+            },
+            {
+              "name": "ux"
+            },
+            {
+              "name": "medium"
+            },
+            {
+              "name": "preset"
+            },
+            {
+              "name": "warning"
+            }
+          ],
+          "repository": {
+            "name": "helianthus-vrc-explorer",
+            "private": false
+          },
+          "body": ""
+        },
+        "fields": [
+          {
+            "name": "Status",
+            "data_type": "single_select",
+            "value": {
+              "name": {
+                "raw": "Todo"
+              }
+            }
+          },
+          {
+            "name": "Release",
+            "data_type": "single_select",
+            "value": null
+          }
+        ]
+      },
+      {
+        "id": 297809980,
+        "content_type": "Issue",
+        "content": {
+          "html_url": "https://github.com/Project-Helianthus/.github/issues/22",
+          "number": 22,
+          "title": "[0.7] Remove every execution-plans reference from the organization profile, guides and templates",
+          "state": "closed",
+          "labels": [],
+          "repository": {
+            "name": ".github",
+            "private": false
+          },
+          "body": "## Source\n\n2026-11-08 0.7 audit, intake F35.\n"
+        },
+        "fields": [
+          {
+            "name": "Status",
+            "data_type": "single_select",
+            "value": {
+              "name": {
+                "raw": "Done"
+              }
+            }
+          },
+          {
+            "name": "Release",
+            "data_type": "single_select",
+            "value": {
+              "name": {
+                "raw": "0.7"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": 297810339,
+        "content_type": "Issue",
+        "content": {
+          "html_url": "https://github.com/Project-Helianthus/developer-workspace/issues/14",
+          "number": 14,
+          "title": "A title from a private repository",
+          "state": "open",
+          "labels": [],
+          "repository": {
+            "name": "developer-workspace",
+            "private": true
+          },
+          "body": "## Source\n\n2026-11-08 0.7 audit, intake F38.\n"
+        },
+        "fields": [
+          {
+            "name": "Status",
+            "data_type": "single_select",
+            "value": {
+              "name": {
+                "raw": "Todo"
+              }
+            }
+          },
+          {
+            "name": "Release",
+            "data_type": "single_select",
+            "value": {
+              "name": {
+                "raw": "0.7"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": 297810419,
+        "content_type": "Issue",
+        "content": {
+          "html_url": "https://github.com/Project-Helianthus/.github/issues/24",
+          "number": 24,
+          "title": "[0.7] Add a convergence check that lists everything still blocking Daybreak for a release",
+          "state": "open",
+          "labels": [],
+          "repository": {
+            "name": ".github",
+            "private": false
+          },
+          "body": "## Source\n\n2026-11-08 0.7 audit, intake F39.\n"
+        },
+        "fields": [
+          {
+            "name": "Status",
+            "data_type": "single_select",
+            "value": {
+              "name": {
+                "raw": "Todo"
+              }
+            }
+          },
+          {
+            "name": "Release",
+            "data_type": "single_select",
+            "value": {
+              "name": {
+                "raw": "0.7"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": 297811136,
+        "content_type": "Issue",
+        "content": {
+          "html_url": "https://github.com/Project-Helianthus/helianthus-matterreg/issues/104",
+          "number": 104,
+          "title": "Keep the node operational key behind a crypto.Signer seam in the Helianthus go-fabric fork",
+          "state": "open",
+          "labels": [],
+          "repository": {
+            "name": "helianthus-matterreg",
+            "private": false
+          },
+          "body": "## Source\n\n2026-11-08 0.7 audit, intake F46.\n"
+        },
+        "fields": [
+          {
+            "name": "Status",
+            "data_type": "single_select",
+            "value": {
+              "name": {
+                "raw": "Todo"
+              }
+            }
+          },
+          {
+            "name": "Release",
+            "data_type": "single_select",
+            "value": {
+              "name": {
+                "raw": "Deferred"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": 297819016,
+        "content_type": "Issue",
+        "content": {
+          "html_url": "https://github.com/Project-Helianthus/helianthus-matterreg/issues/24",
+          "number": 24,
+          "title": "[0.7] Complete and bench-test the Matter bridge on go-fabric v0.18 (not shipped in 0.7)",
+          "state": "open",
+          "labels": [],
+          "repository": {
+            "name": "helianthus-matterreg",
+            "private": false
+          },
+          "body": ""
+        },
+        "fields": [
+          {
+            "name": "Status",
+            "data_type": "single_select",
+            "value": {
+              "name": {
+                "raw": "In Progress"
+              }
+            }
+          },
+          {
+            "name": "Release",
+            "data_type": "single_select",
+            "value": {
+              "name": {
+                "raw": "0.7"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": 241196114,
+        "content_type": "DraftIssue",
+        "content": {
+          "title": "[0.7] Adopt clear roles and reconcile runtime bindings"
+        },
+        "fields": [
+          {
+            "name": "Status",
+            "data_type": "single_select",
+            "value": {
+              "name": {
+                "raw": "Done"
+              }
+            }
+          },
+          {
+            "name": "Release",
+            "data_type": "single_select",
+            "value": {
+              "name": {
+                "raw": "0.7"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "4": [
+      {
+        "id": 297870814,
+        "content_type": "Issue",
+        "content": {
+          "html_url": "https://github.com/Project-Helianthus/helianthus-matterreg/issues/103",
+          "number": 103,
+          "title": "[0.8] Configure production attestation trust and test that every failure path fails closed",
+          "state": "open",
+          "labels": [],
+          "repository": {
+            "name": "helianthus-matterreg",
+            "private": false
+          },
+          "body": "## Source\n\n2026-11-08 0.7 audit, intake F45.\n"
+        },
+        "fields": [
+          {
+            "name": "Status",
+            "data_type": "single_select",
+            "value": {
+              "name": {
+                "raw": "Todo"
+              }
+            }
+          },
+          {
+            "name": "Release",
+            "data_type": "single_select",
+            "value": {
+              "name": {
+                "raw": "0.8"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "security": {
+    "policy": false,
+    "private_reporting": {
+      ".github": true,
+      "helianthus-gateway": true
+    }
+  }
+}
