@@ -17,7 +17,7 @@ Keep these boundaries explicit:
 
 - protocol-native transport, identity, evidence, and capabilities remain owned
   by the corresponding protocol repositories
-- the current eBUS runtime repository is named `helianthus-ebusgateway`
+- the current eBUS runtime repository is named `helianthus-gateway`
 - `helianthus-ebusreg` remains the eBUS-native registry, identity, and
   projection repository
 - `helianthus-semreg` is the current canonical owner of promoted
@@ -38,7 +38,7 @@ shapes.
 | --- | --- |
 | `helianthus-ebusgo` | eBUS transport, framing, protocol primitives, and reusable codecs |
 | `helianthus-ebusreg` | eBUS-native registry, identity, qualification, and projection |
-| `helianthus-ebusgateway` | current runtime composition and scoped public surfaces: GraphQL, MCP, Portal, metrics, scans, and integrated adapter mux; the universal public lifecycle/configuration service remains in progress |
+| `helianthus-gateway` | current runtime composition and scoped public surfaces: GraphQL, MCP, Portal, metrics, scans, and integrated adapter mux; the universal public lifecycle/configuration service remains in progress |
 | `helianthus-semreg` | canonical protocol-neutral semantic contracts, publication kernel, capability packs, and compatibility fixtures |
 | `helianthus-ha-addon` | Home Assistant add-on packaging |
 | `helianthus-ha-integration` | Home Assistant consumer of the public gateway contract |
@@ -75,7 +75,7 @@ product.
 
 | Repository | Status and replacement |
 | --- | --- |
-| `helianthus-ebus-adapter-proxy` | Deprecated; new mux work belongs in `helianthus-ebusgateway` over `helianthus-ebusgo` transports |
+| `helianthus-ebus-adapter-proxy` | Deprecated; new mux work belongs in `helianthus-gateway` over `helianthus-ebusgo` transports |
 | `helianthus-tinyebus` | Deprecated historical oracle, harness, and bridge reference |
 | `helianthus-ebus-adapter-pic` | Deprecated historical firmware, validation, and oracle reference |
 

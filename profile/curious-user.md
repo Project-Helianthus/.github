@@ -8,7 +8,7 @@ avoid deprecated topology components.
 1. Start with
    [`helianthus-ha-addon`](https://github.com/Project-Helianthus/helianthus-ha-addon).
    It packages the current
-   [`helianthus-ebusgateway`](https://github.com/Project-Helianthus/helianthus-ebusgateway)
+   [`helianthus-gateway`](https://github.com/Project-Helianthus/helianthus-gateway)
    runtime and exposes GraphQL, MCP, and Portal.
 2. Configure only the protocol path supported for your equipment and current
    release. eBUS is the most mature track; EEBUS, MODBUS/SunSpec, CAN-based
@@ -23,7 +23,7 @@ avoid deprecated topology components.
 
 [`helianthus-ebus-adapter-proxy`](https://github.com/Project-Helianthus/helianthus-ebus-adapter-proxy)
 is deprecated. Do not add it to a new installation. Adapter sharing and mux
-behavior for new work belongs in `helianthus-ebusgateway`, using reusable
+behavior for new work belongs in `helianthus-gateway`, using reusable
 `helianthus-ebusgo` transports.
 
 `helianthus-tinyebus` and `helianthus-ebus-adapter-pic` are also deprecated
@@ -32,7 +32,7 @@ historical references, not current installation choices.
 ## Minimal Mental Model
 
 - `helianthus-ha-addon`: packages the current gateway runtime
-- `helianthus-ebusgateway`: active GraphQL, MCP, Portal, and runtime edge
+- `helianthus-gateway`: active GraphQL, MCP, Portal, and runtime edge
 - protocol runtime/registry: preserves native identity and evidence
 - `helianthus-ha-integration`: stable Home Assistant consumer
 

@@ -45,8 +45,8 @@ without credentials:
 The public path is:
 
 ```bash
-git clone https://github.com/Project-Helianthus/helianthus-ebusgateway.git
-cd helianthus-ebusgateway
+git clone https://github.com/Project-Helianthus/helianthus-gateway.git
+cd helianthus-gateway
 git rev-parse HEAD
 GOWORK=off go mod download
 ./scripts/ci_local.sh

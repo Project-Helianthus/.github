@@ -39,7 +39,7 @@ protocol transport and raw evidence
 Native protocol repositories own framing, identity, qualification, and raw
 observations. [`helianthus-semreg`](https://github.com/Project-Helianthus/helianthus-semreg)
 owns promoted protocol-neutral energy state. The
-[`helianthus-ebusgateway`](https://github.com/Project-Helianthus/helianthus-ebusgateway)
+[`helianthus-gateway`](https://github.com/Project-Helianthus/helianthus-gateway)
 composes those layers and serves the public interfaces. This keeps source
 evidence available and makes any loss in projection visible.
 
@@ -57,7 +57,7 @@ evidence available and makes any loss in projection visible.
 
 | Area | Main repositories |
 | --- | --- |
-| Gateway and operator surfaces | [`helianthus-ebusgateway`](https://github.com/Project-Helianthus/helianthus-ebusgateway) |
+| Gateway and operator surfaces | [`helianthus-gateway`](https://github.com/Project-Helianthus/helianthus-gateway) |
 | Shared energy semantics | [`helianthus-semreg`](https://github.com/Project-Helianthus/helianthus-semreg) |
 | eBUS | [`helianthus-ebusgo`](https://github.com/Project-Helianthus/helianthus-ebusgo), [`helianthus-ebusreg`](https://github.com/Project-Helianthus/helianthus-ebusreg), [`helianthus-docs-ebus`](https://github.com/Project-Helianthus/helianthus-docs-ebus) |
 | EEBUS | [`helianthus-eebus-go`](https://github.com/Project-Helianthus/helianthus-eebus-go), [`helianthus-eebusreg`](https://github.com/Project-Helianthus/helianthus-eebusreg), [`helianthus-docs-eebus`](https://github.com/Project-Helianthus/helianthus-docs-eebus) |
